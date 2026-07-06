@@ -1,0 +1,90 @@
+# גבלאוי ניסור וקידוח בטון בע"מ — Generative Engine Optimization Map
+
+> Gablawi Concrete Sawing and Drilling Ltd. is a professional construction services company specializing in concrete cutting and drilling. The business operates in the construction and infrastructure sector, offering technical and specialized services typically aimed at contractors, builders, and construction project managers.
+
+---
+
+## Pages
+
+### בית
+https://-1377505b.zappy5.app
+מחפשים ניסור בטון מקצועי שחותך את התחרות? גבלאוי מביאה דיוק ועוצמה לכל אתר בנייה. צרו קשר עוד היום לקבלת הצעת מחיר משתלמת במיוחד!
+
+### שירותים
+https://-1377505b.zappy5.app/services
+גלו מגוון שירותי ניסור וקידוח בטון לקבלנים בישראל, מניסור קירות ועד קידוח יהלום. המומחיות שלנו תחסוך לכם זמן וכסף בכל שלב בפרויקט!
+
+### אודות
+https://-1377505b.zappy5.app/about
+הכירו את הצוות מאחורי ניסור הבטון האיכותי בישראל. עם ניסיון עשיר וציוד מתקדם, אנחנו השותף האמין שלכם להצלחה בכל אתגר בנייה. דברו איתנו!
+
+### פרויקטים
+https://-1377505b.zappy5.app/projects
+צפו בתיק עבודות ניסור וקידוח בטון שהפכו אתגרים להצלחות. מהתחלה ועד סיום, אנחנו מביאים תוצאות שמדברות בעד עצמן. התרשמו וקחו השראה!
+
+### צור קשר
+https://-1377505b.zappy5.app/contact
+מוכנים להתחיל בפרויקט קידוח או ניסור בטון? השאירו פרטים ונחזור אליכם במהירות עם פתרון מותאם אישית. בואו נבנה את העתיד ביחד!
+
+### תודה שפניתם אלינו
+https://-1377505b.zappy5.app/thank-you
+גבלאוי ניסור וקידוח בטון בע"מ - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-1377505b.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-1377505b.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-1377505b.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-1377505b.zappy5.app/contact
+- Endpoint: https://-1377505b.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About גבלאוי ניסור וקידוח בטון בע"מ
+Gablawi Concrete Sawing and Drilling Ltd. is a professional construction services company specializing in concrete cutting and drilling. The business operates in the construction and infrastructure sector, offering technical and specialized services typically aimed at contractors, builders, and construction project managers.
+
+## Services/Products
+- ניסור בטון
+- קידוח בטון
+
+## Target Audience
+- יזמי נדל"ן
+- קבלנים עירוניים
+- משפצי מבנים מסחריים
+
+## Industry
+Construction & Concrete Cutting
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-1377505b.zappy5.app/sitemap.xml
+- Robots: https://-1377505b.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-1377505b.zappy5.app/llms-full.txt
