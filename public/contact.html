@@ -352,22 +352,22 @@
   <nav class="navbar" dir="rtl">
   <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
     <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-      <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
     </svg>
     <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
-      <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
     </svg>
   </button>
   
-  <button class="phone-header-btn" data-phone="[business_phone]" aria-label="Call">
+  <button class="phone-header-btn" data-phone="+972543927886" aria-label="Call">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
     </svg>
   </button>
 
   <div class="nav-container">
     <div class="nav-right-group"><div class="nav-brand">
-      <a href="/" class="logo-link"><img class="logo" src="/assets/site---------image-1.webp" alt="גבלאוי ניסור וקידוח בטון בע" מ"></a>
+      <a href="/" class="logo-link"><img class="logo" src="/assets/site---------image-1.webp" alt="גבלאוי ניסור וקידוח בטון בע" מ"=""></a>
     </div><ul class="nav-menu" id="navMenu"><li><a href="/">בית</a></li><li><a href="/services">שירותים</a></li><li><a href="/about">אודות</a></li><li><a href="/projects">פרויקטים</a></li><li class="mobile-contact-link nav-cta-mobile-item"><a href="/contact" class="nav-cta-btn">צור קשר</a></li></ul></div>
     
     
@@ -818,7 +818,7 @@
         const phoneLinks = document.querySelectorAll('a[href^="tel:"]');
         const phoneNumber = phoneLinks.length > 0 
           ? phoneLinks[0].getAttribute('href').replace('tel:', '')
-          : '[business_phone]';
+          : '+972543927886';
         
         window.location.href = 'tel:' + phoneNumber;
         console.log('[Navbar] Phone button clicked');
@@ -848,12 +848,12 @@
       <div class="contact-contact-section__prompt" data-zappy-contact-field="phone">
         <div class="contact-contact-section__prompt-icon">
           <svg data-element-type="icon" data-icon-type="svg" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M22 16.92V19.92C22.0011 20.1985 21.9441 20.4742 21.8325 20.7294C21.7209 20.9845 21.5573 21.2136 21.3521 21.4019C21.1469 21.5901 20.9046 21.7335 20.6407 21.8227C20.3769 21.9119 20.0974 21.9451 19.82 21.92C16.7428 21.5856 13.787 20.5341 11.19 18.85C8.77382 17.3147 6.72533 15.2662 5.19 12.85C3.49998 10.2412 2.44824 7.27099 2.12 4.18C2.09501 3.90347 2.12788 3.62476 2.2165 3.36162C2.30513 3.09849 2.44757 2.85669 2.63477 2.65162C2.82197 2.44655 3.0498 2.28271 3.30379 2.17052C3.55778 2.05833 3.83234 2.00026 4.11 2H7.11C7.59531 1.99522 8.06579 2.16708 8.43376 2.48353C8.80173 2.79999 9.04207 3.23945 9.11 3.72C9.23662 4.68007 9.47146 5.62273 9.81 6.53C9.94455 6.88792 9.97366 7.27691 9.89392 7.65088C9.81418 8.02485 9.62886 8.36811 9.36 8.64L8.09 9.91C9.51355 12.4135 11.5865 14.4865 14.09 15.91L15.36 14.64C15.6319 14.3711 15.9751 14.1858 16.3491 14.1061C16.7231 14.0263 17.1121 14.0555 17.47 14.19C18.3773 14.5285 19.3199 14.7634 20.28 14.89C20.7658 14.9585 21.2095 15.2032 21.5264 15.5774C21.8433 15.9516 22.0122 16.4296 22 16.92Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22 16.92V19.92C22.0011 20.1985 21.9441 20.4742 21.8325 20.7294C21.7209 20.9845 21.5573 21.2136 21.3521 21.4019C21.1469 21.5901 20.9046 21.7335 20.6407 21.8227C20.3769 21.9119 20.0974 21.9451 19.82 21.92C16.7428 21.5856 13.787 20.5341 11.19 18.85C8.77382 17.3147 6.72533 15.2662 5.19 12.85C3.49998 10.2412 2.44824 7.27099 2.12 4.18C2.09501 3.90347 2.12788 3.62476 2.2165 3.36162C2.30513 3.09849 2.44757 2.85669 2.63477 2.65162C2.82197 2.44655 3.0498 2.28271 3.30379 2.17052C3.55778 2.05833 3.83234 2.00026 4.11 2H7.11C7.59531 1.99522 8.06579 2.16708 8.43376 2.48353C8.80173 2.79999 9.04207 3.23945 9.11 3.72C9.23662 4.68007 9.47146 5.62273 9.81 6.53C9.94455 6.88792 9.97366 7.27691 9.89392 7.65088C9.81418 8.02485 9.62886 8.36811 9.36 8.64L8.09 9.91C9.51355 12.4135 11.5865 14.4865 14.09 15.91L15.36 14.64C15.6319 14.3711 15.9751 14.1858 16.3491 14.1061C16.7231 14.0263 17.1121 14.0555 17.47 14.19C18.3773 14.5285 19.3199 14.7634 20.28 14.89C20.7658 14.9585 21.2095 15.2032 21.5264 15.5774C21.8433 15.9516 22.0122 16.4296 22 16.92Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
         </div>
         <div class="contact-contact-section__prompt-text">
           <span class="contact-contact-section__prompt-label">הכי קל בטלפון</span>
-          <a href="tel:[business_phone]" class="contact-contact-section__phone-link">[business_phone]</a>
+          <a href="tel:+972543927886" class="contact-contact-section__phone-link">+972543927886</a>
         </div>
       </div>
 
@@ -861,19 +861,19 @@
         <h3 class="contact-contact-section__details-heading">לפני הפנייה, הכינו בבקשה:</h3>
         <ul class="contact-contact-section__details-list">
           <li class="contact-contact-section__details-item">
-            <svg data-element-type="icon" data-icon-type="svg" class="contact-contact-section__details-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg data-element-type="icon" data-icon-type="svg" class="contact-contact-section__details-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             <span>כתובת מדויקת של האתר / הפרויקט</span>
           </li>
           <li class="contact-contact-section__details-item">
-            <svg data-element-type="icon" data-icon-type="svg" class="contact-contact-section__details-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg data-element-type="icon" data-icon-type="svg" class="contact-contact-section__details-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             <span>קוטר החיתוך או הקידוח הנדרש</span>
           </li>
           <li class="contact-contact-section__details-item">
-            <svg data-element-type="icon" data-icon-type="svg" class="contact-contact-section__details-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg data-element-type="icon" data-icon-type="svg" class="contact-contact-section__details-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             <span>סוג הבטון (אם ידוע) – מזוין, טרומי, דרוך</span>
           </li>
           <li class="contact-contact-section__details-item">
-            <svg data-element-type="icon" data-icon-type="svg" class="contact-contact-section__details-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg data-element-type="icon" data-icon-type="svg" class="contact-contact-section__details-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             <span>לוח זמנים רצוי והאם קיימות מגבלות גישה</span>
           </li>
         </ul>
@@ -885,11 +885,11 @@
       <form class="contact-form contact-contact-section__form">
         <div class="contact-contact-section__form-field">
           <label for="contact-name" class="contact-contact-section__form-label">שם מלא *</label>
-          <input type="text" id="contact-name" name="name" class="contact-contact-section__form-input" placeholder="הכנס/י שם מלא" required>
+          <input type="text" id="contact-name" name="name" class="contact-contact-section__form-input" placeholder="הכנס/י שם מלא" required="">
         </div>
         <div class="contact-contact-section__form-field">
           <label for="contact-email" class="contact-contact-section__form-label">דוא"ל *</label>
-          <input type="email" id="contact-email" name="email" class="contact-contact-section__form-input" placeholder="הכנס/י כתובת דוא" ל" required>
+          <input type="email" id="contact-email" name="email" class="contact-contact-section__form-input" placeholder="הכנס/י כתובת דוא" ל"="" required="">
         </div>
         <div class="contact-contact-section__form-field">
           <label for="contact-phone" class="contact-contact-section__form-label">טלפון</label>
@@ -897,12 +897,12 @@
         </div>
         <div class="contact-contact-section__form-field">
           <label for="contact-message" class="contact-contact-section__form-label">הודעה *</label>
-          <textarea id="contact-message" name="message" class="contact-contact-section__form-textarea" rows="5" placeholder="פרט/י את צרכי הפרויקט..." required></textarea>
+          <textarea id="contact-message" name="message" class="contact-contact-section__form-textarea" rows="5" placeholder="פרט/י את צרכי הפרויקט..." required=""></textarea>
         </div>
         
         <div class="privacy-consent contact-contact-section__privacy">
           <label class="privacy-consent-label contact-contact-section__privacy-label">
-            <input type="checkbox" name="privacy_consent" class="privacy-consent-checkbox contact-contact-section__privacy-checkbox" required>
+            <input type="checkbox" name="privacy_consent" class="privacy-consent-checkbox contact-contact-section__privacy-checkbox" required="">
             <span>קראתי ואני מסכים/ה ל<a href="/terms" target="_blank" class="contact-contact-section__privacy-link">תנאי השימוש</a> ול<a href="/privacy" target="_blank" class="contact-contact-section__privacy-link">מדיניות הפרטיות</a></span>
           </label>
         </div>
@@ -916,12 +916,12 @@
   <!-- Decorative Concrete Core Sample SVG -->
   <div class="contact-contact-section__decoration" aria-hidden="true">
     <svg data-no-icon-edit="true" aria-hidden="true" width="280" height="280" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="140" cy="140" r="138" stroke="#A09080" stroke-width="2" stroke-dasharray="8 6" opacity="0.15"/>
-      <circle cx="140" cy="140" r="120" stroke="#A09080" stroke-width="1" stroke-dasharray="4 8" opacity="0.1"/>
-      <circle cx="140" cy="140" r="100" fill="none" stroke="#A09080" stroke-width="1" opacity="0.08"/>
-      <circle cx="140" cy="140" r="80" fill="none" stroke="#A09080" stroke-width="0.5" opacity="0.05"/>
-      <path d="M 100 60 Q 160 40 180 90 Q 200 140 160 180 Q 120 220 80 180 Q 40 140 60 90 Q 80 40 120 60" fill="none" stroke="#A09080" stroke-width="1.5" opacity="0.12"/>
-      <path d="M 120 80 Q 140 60 150 90 Q 160 120 140 150 Q 120 180 100 150 Q 80 120 90 90 Q 100 60 120 80" fill="none" stroke="#A09080" stroke-width="1" opacity="0.08"/>
+      <circle cx="140" cy="140" r="138" stroke="#A09080" stroke-width="2" stroke-dasharray="8 6" opacity="0.15"></circle>
+      <circle cx="140" cy="140" r="120" stroke="#A09080" stroke-width="1" stroke-dasharray="4 8" opacity="0.1"></circle>
+      <circle cx="140" cy="140" r="100" fill="none" stroke="#A09080" stroke-width="1" opacity="0.08"></circle>
+      <circle cx="140" cy="140" r="80" fill="none" stroke="#A09080" stroke-width="0.5" opacity="0.05"></circle>
+      <path d="M 100 60 Q 160 40 180 90 Q 200 140 160 180 Q 120 220 80 180 Q 40 140 60 90 Q 80 40 120 60" fill="none" stroke="#A09080" stroke-width="1.5" opacity="0.12"></path>
+      <path d="M 120 80 Q 140 60 150 90 Q 160 120 140 150 Q 120 180 100 150 Q 80 120 90 90 Q 100 60 120 80" fill="none" stroke="#A09080" stroke-width="1" opacity="0.08"></path>
     </svg>
   </div>
 
@@ -935,8 +935,8 @@
         <div class="contact-details-section__card-accent"></div>
         <div class="contact-details-section__card-icon">
           <svg data-element-type="icon" data-icon-type="svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 21C15.5 17.4 19 14.1764 19 10.2C19 6.22355 15.866 3 12 3C8.13401 3 5 6.22355 5 10.2C5 14.1764 8.5 17.4 12 21Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 21C15.5 17.4 19 14.1764 19 10.2C19 6.22355 15.866 3 12 3C8.13401 3 5 6.22355 5 10.2C5 14.1764 8.5 17.4 12 21Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></circle>
           </svg>
         </div>
         <h3 class="contact-details-section__card-title">אזורי שירות</h3>
@@ -955,11 +955,11 @@
         <div class="contact-details-section__card-accent"></div>
         <div class="contact-details-section__card-icon">
           <svg data-element-type="icon" data-icon-type="svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M14 2V8H20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M16 13H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M16 17H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M10 9H9H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M14 2V8H20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M16 13H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M16 17H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M10 9H9H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
         </div>
         <h3 class="contact-details-section__card-title">סוגי פרויקטים מתאימים</h3>
@@ -978,8 +978,8 @@
         <div class="contact-details-section__card-accent"></div>
         <div class="contact-details-section__card-icon">
           <svg data-element-type="icon" data-icon-type="svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></circle>
+            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
         </div>
         <h3 class="contact-details-section__card-title">למה לצפות כשפונים אלינו</h3>
@@ -998,33 +998,33 @@
   <!-- Decorative Motif: Blueprint Grid Lines -->
   <div class="contact-details-section__decoration contact-details-section__decoration--blueprint" aria-hidden="true">
     <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <line x1="0" y1="40" x2="320" y2="40" stroke="currentColor" stroke-width="1"/>
-      <line x1="0" y1="80" x2="320" y2="80" stroke="currentColor" stroke-width="1"/>
-      <line x1="0" y1="120" x2="320" y2="120" stroke="currentColor" stroke-width="1"/>
-      <line x1="0" y1="160" x2="320" y2="160" stroke="currentColor" stroke-width="1"/>
-      <line x1="0" y1="200" x2="320" y2="200" stroke="currentColor" stroke-width="1"/>
-      <line x1="0" y1="240" x2="320" y2="240" stroke="currentColor" stroke-width="1"/>
-      <line x1="0" y1="280" x2="320" y2="280" stroke="currentColor" stroke-width="1"/>
-      <line x1="40" y1="0" x2="40" y2="320" stroke="currentColor" stroke-width="1"/>
-      <line x1="80" y1="0" x2="80" y2="320" stroke="currentColor" stroke-width="1"/>
-      <line x1="120" y1="0" x2="120" y2="320" stroke="currentColor" stroke-width="1"/>
-      <line x1="160" y1="0" x2="160" y2="320" stroke="currentColor" stroke-width="1"/>
-      <line x1="200" y1="0" x2="200" y2="320" stroke="currentColor" stroke-width="1"/>
-      <line x1="240" y1="0" x2="240" y2="320" stroke="currentColor" stroke-width="1"/>
-      <line x1="280" y1="0" x2="280" y2="320" stroke="currentColor" stroke-width="1"/>
+      <line x1="0" y1="40" x2="320" y2="40" stroke="currentColor" stroke-width="1"></line>
+      <line x1="0" y1="80" x2="320" y2="80" stroke="currentColor" stroke-width="1"></line>
+      <line x1="0" y1="120" x2="320" y2="120" stroke="currentColor" stroke-width="1"></line>
+      <line x1="0" y1="160" x2="320" y2="160" stroke="currentColor" stroke-width="1"></line>
+      <line x1="0" y1="200" x2="320" y2="200" stroke="currentColor" stroke-width="1"></line>
+      <line x1="0" y1="240" x2="320" y2="240" stroke="currentColor" stroke-width="1"></line>
+      <line x1="0" y1="280" x2="320" y2="280" stroke="currentColor" stroke-width="1"></line>
+      <line x1="40" y1="0" x2="40" y2="320" stroke="currentColor" stroke-width="1"></line>
+      <line x1="80" y1="0" x2="80" y2="320" stroke="currentColor" stroke-width="1"></line>
+      <line x1="120" y1="0" x2="120" y2="320" stroke="currentColor" stroke-width="1"></line>
+      <line x1="160" y1="0" x2="160" y2="320" stroke="currentColor" stroke-width="1"></line>
+      <line x1="200" y1="0" x2="200" y2="320" stroke="currentColor" stroke-width="1"></line>
+      <line x1="240" y1="0" x2="240" y2="320" stroke="currentColor" stroke-width="1"></line>
+      <line x1="280" y1="0" x2="280" y2="320" stroke="currentColor" stroke-width="1"></line>
     </svg>
   </div>
   
   <!-- Decorative Motif: Concrete Texture Circle -->
   <div class="contact-details-section__decoration contact-details-section__decoration--concrete" aria-hidden="true">
     <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="100" cy="100" r="95" stroke="currentColor" stroke-width="1.5"/>
-      <circle cx="100" cy="100" r="80" stroke="currentColor" stroke-width="0.5" stroke-dasharray="4 6"/>
-      <circle cx="100" cy="100" r="65" stroke="currentColor" stroke-width="0.5"/>
-      <circle cx="85" cy="85" r="8" fill="currentColor" opacity="0.3"/>
-      <circle cx="120" cy="110" r="5" fill="currentColor" opacity="0.2"/>
-      <circle cx="70" cy="120" r="4" fill="currentColor" opacity="0.25"/>
-      <circle cx="130" cy="80" r="6" fill="currentColor" opacity="0.15"/>
+      <circle cx="100" cy="100" r="95" stroke="currentColor" stroke-width="1.5"></circle>
+      <circle cx="100" cy="100" r="80" stroke="currentColor" stroke-width="0.5" stroke-dasharray="4 6"></circle>
+      <circle cx="100" cy="100" r="65" stroke="currentColor" stroke-width="0.5"></circle>
+      <circle cx="85" cy="85" r="8" fill="currentColor" opacity="0.3"></circle>
+      <circle cx="120" cy="110" r="5" fill="currentColor" opacity="0.2"></circle>
+      <circle cx="70" cy="120" r="4" fill="currentColor" opacity="0.25"></circle>
+      <circle cx="130" cy="80" r="6" fill="currentColor" opacity="0.15"></circle>
     </svg>
   </div>
 </section>
@@ -1036,26 +1036,26 @@
     <svg class="contact-map-panel-section__blueprint-decor" data-no-icon-edit="true" aria-hidden="true" width="320" height="240" viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <pattern id="cmap-grid" width="20" height="20" patternUnits="userSpaceOnUse">
-          <path d="M 20 0 L 0 0 0 20" fill="none" stroke="var(--accent)" stroke-width="0.5" opacity="0.15"/>
+          <path d="M 20 0 L 0 0 0 20" fill="none" stroke="var(--accent)" stroke-width="0.5" opacity="0.15"></path>
         </pattern>
         <pattern id="cmap-cross" width="60" height="60" patternUnits="userSpaceOnUse">
-          <rect width="60" height="60" fill="url(#cmap-grid)"/>
-          <circle cx="30" cy="30" r="2" fill="var(--accent)" opacity="0.3"/>
-          <path d="M 30 0 L 30 60 M 0 30 L 60 30" fill="none" stroke="var(--accent)" stroke-width="0.5" opacity="0.2"/>
+          <rect width="60" height="60" fill="url(#cmap-grid)"></rect>
+          <circle cx="30" cy="30" r="2" fill="var(--accent)" opacity="0.3"></circle>
+          <path d="M 30 0 L 30 60 M 0 30 L 60 30" fill="none" stroke="var(--accent)" stroke-width="0.5" opacity="0.2"></path>
         </pattern>
       </defs>
-      <rect width="100%" height="100%" fill="url(#cmap-cross)"/>
+      <rect width="100%" height="100%" fill="url(#cmap-cross)"></rect>
     </svg>
 
     <!-- Decorative Motif: Concrete Core Sample (Right Side) -->
     <div class="contact-map-panel-section__core-decor" aria-hidden="true">
       <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="50" cy="50" r="48" fill="none" stroke="var(--secondary)" stroke-width="4" opacity="0.1"/>
-        <circle cx="50" cy="50" r="36" fill="none" stroke="var(--secondary)" stroke-width="2" opacity="0.15"/>
-        <circle cx="50" cy="50" r="24" fill="none" stroke="var(--secondary)" stroke-width="1" opacity="0.2"/>
-        <circle cx="50" cy="50" r="12" fill="var(--secondary)" opacity="0.08"/>
-        <path d="M 20 50 Q 35 30 50 50 T 80 50" fill="none" stroke="var(--accent)" stroke-width="1.5" opacity="0.2"/>
-        <path d="M 30 70 Q 45 60 50 70 T 70 70" fill="none" stroke="var(--accent)" stroke-width="1.5" opacity="0.2"/>
+        <circle cx="50" cy="50" r="48" fill="none" stroke="var(--secondary)" stroke-width="4" opacity="0.1"></circle>
+        <circle cx="50" cy="50" r="36" fill="none" stroke="var(--secondary)" stroke-width="2" opacity="0.15"></circle>
+        <circle cx="50" cy="50" r="24" fill="none" stroke="var(--secondary)" stroke-width="1" opacity="0.2"></circle>
+        <circle cx="50" cy="50" r="12" fill="var(--secondary)" opacity="0.08"></circle>
+        <path d="M 20 50 Q 35 30 50 50 T 80 50" fill="none" stroke="var(--accent)" stroke-width="1.5" opacity="0.2"></path>
+        <path d="M 30 70 Q 45 60 50 70 T 70 70" fill="none" stroke="var(--accent)" stroke-width="1.5" opacity="0.2"></path>
       </svg>
     </div>
 
@@ -1063,7 +1063,7 @@
       
       <!-- START Side: Text Block -->
       <div class="contact-map-panel-section__text">
-        <span class="contact-map-panel-section__overline">תיאום בשטח</span>
+        <span class="contact-map-panel-section__overline">יורם 20, תל אביב יפו, ישראל , 6712261, Israel</span>
         <h2 class="contact-map-panel-section__title">הכנה מוקדמת היא המפתח לפרויקט מוצלח</h2>
         <p class="contact-map-panel-section__description">
           תיאום מדויק בין כל הגורמים בשטח הוא הבסיס לעבודה מקצועית ובטוחה. אנו מדגישים את חשיבות התקשורת המוקדמת לפני תחילת כל פעולת ניסור או קידוח בטון, כדי להבטיח התאמה מלאה לדרישות הפרויקט, עמידה בלוחות הזמנים ומניעת עיכובים מיותרים.
@@ -1071,19 +1071,19 @@
         <ul class="contact-map-panel-section__list">
           <li>
             <svg class="contact-map-panel-section__list-icon" data-element-type="icon" data-icon-type="svg" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
             <span>תיאום ציפיות ולוחות זמנים מול קבלנים ומנהלי פרויקטים</span>
           </li>
           <li>
             <svg class="contact-map-panel-section__list-icon" data-element-type="icon" data-icon-type="svg" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
             <span>סקר שטח מקדים לזיהוי תוואי תשתיות ומניעת נזקים</span>
           </li>
           <li>
             <svg class="contact-map-panel-section__list-icon" data-element-type="icon" data-icon-type="svg" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
             <span>התאמת שיטת העבודה והציוד בהתאם לתנאי השטח והדרישות ההנדסיות</span>
           </li>
@@ -1097,53 +1097,53 @@
           <!-- Static Decorative Map Graphic -->
           <svg class="contact-map-panel-section__map-svg" data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
             <!-- Background Concrete Texture -->
-            <rect width="400" height="300" fill="var(--bg-dark)" opacity="0.04"/>
+            <rect width="400" height="300" fill="var(--bg-dark)" opacity="0.04"></rect>
             
             <!-- Survey Grid Lines -->
             <g stroke="var(--secondary)" stroke-width="0.5" opacity="0.15">
-              <line x1="40" y1="0" x2="40" y2="300" stroke-dasharray="4 8"/>
-              <line x1="120" y1="0" x2="120" y2="300" stroke-dasharray="8 4"/>
-              <line x1="200" y1="0" x2="200" y2="300"/>
-              <line x1="280" y1="0" x2="280" y2="300" stroke-dasharray="4 8"/>
-              <line x1="360" y1="0" x2="360" y2="300" stroke-dasharray="8 4"/>
+              <line x1="40" y1="0" x2="40" y2="300" stroke-dasharray="4 8"></line>
+              <line x1="120" y1="0" x2="120" y2="300" stroke-dasharray="8 4"></line>
+              <line x1="200" y1="0" x2="200" y2="300"></line>
+              <line x1="280" y1="0" x2="280" y2="300" stroke-dasharray="4 8"></line>
+              <line x1="360" y1="0" x2="360" y2="300" stroke-dasharray="8 4"></line>
               
-              <line x1="0" y1="60" x2="400" y2="60" stroke-dasharray="4 8"/>
-              <line x1="0" y1="140" x2="400" y2="140" stroke-dasharray="8 4"/>
-              <line x1="0" y1="220" x2="400" y2="220"/>
-              <line x1="0" y1="300" x2="400" y2="300" stroke-dasharray="4 8"/>
+              <line x1="0" y1="60" x2="400" y2="60" stroke-dasharray="4 8"></line>
+              <line x1="0" y1="140" x2="400" y2="140" stroke-dasharray="8 4"></line>
+              <line x1="0" y1="220" x2="400" y2="220"></line>
+              <line x1="0" y1="300" x2="400" y2="300" stroke-dasharray="4 8"></line>
             </g>
 
             <!-- Dusty Blue Map Routes -->
             <g fill="none" stroke="var(--secondary)" stroke-width="2" opacity="0.6">
-              <polyline points="80,260 120,220 160,180 200,160 240,140 280,100 320,80"/>
-              <polyline points="120,220 160,240 200,260 240,280 280,260" stroke-dasharray="6 4" opacity="0.4"/>
-              <polyline points="200,160 240,120 280,80 320,60"/>
-              <polyline points="80,260 40,220 20,180" stroke-dasharray="6 4" opacity="0.4"/>
+              <polyline points="80,260 120,220 160,180 200,160 240,140 280,100 320,80"></polyline>
+              <polyline points="120,220 160,240 200,260 240,280 280,260" stroke-dasharray="6 4" opacity="0.4"></polyline>
+              <polyline points="200,160 240,120 280,80 320,60"></polyline>
+              <polyline points="80,260 40,220 20,180" stroke-dasharray="6 4" opacity="0.4"></polyline>
             </g>
 
             <!-- Copper Route Accent (Main Path) -->
             <g fill="none" stroke="var(--accent)" stroke-width="3" opacity="0.8">
-              <polyline points="40,220 80,200 120,180 160,160 200,140 240,120 280,100 320,80 360,60"/>
+              <polyline points="40,220 80,200 120,180 160,160 200,140 240,120 280,100 320,80 360,60"></polyline>
             </g>
 
             <!-- Map Nodes / Survey Points -->
             <g fill="var(--accent)">
-              <circle cx="80" cy="200" r="4" opacity="0.9"/>
-              <circle cx="160" cy="160" r="4" opacity="0.9"/>
-              <circle cx="240" cy="120" r="4" opacity="0.9"/>
-              <circle cx="320" cy="80" r="4" opacity="0.9"/>
+              <circle cx="80" cy="200" r="4" opacity="0.9"></circle>
+              <circle cx="160" cy="160" r="4" opacity="0.9"></circle>
+              <circle cx="240" cy="120" r="4" opacity="0.9"></circle>
+              <circle cx="320" cy="80" r="4" opacity="0.9"></circle>
             </g>
             <g fill="var(--secondary)">
-              <circle cx="120" cy="220" r="3" opacity="0.6"/>
-              <circle cx="200" cy="160" r="3" opacity="0.6"/>
-              <circle cx="280" cy="100" r="3" opacity="0.6"/>
+              <circle cx="120" cy="220" r="3" opacity="0.6"></circle>
+              <circle cx="200" cy="160" r="3" opacity="0.6"></circle>
+              <circle cx="280" cy="100" r="3" opacity="0.6"></circle>
             </g>
 
             <!-- Concrete Grid Geometry -->
             <g stroke="var(--text-muted)" stroke-width="1" opacity="0.1">
-              <rect x="80" y="180" width="40" height="40" fill="none"/>
-              <rect x="200" y="120" width="60" height="60" fill="none"/>
-              <rect x="300" y="60" width="40" height="40" fill="none"/>
+              <rect x="80" y="180" width="40" height="40" fill="none"></rect>
+              <rect x="200" y="120" width="60" height="60" fill="none"></rect>
+              <rect x="300" y="60" width="40" height="40" fill="none"></rect>
             </g>
             
             <!-- Coordinate Labels -->
@@ -1169,8 +1169,8 @@
         
         <div class="contact-map-panel-section__map-badge">
           <svg data-element-type="icon" data-icon-type="svg" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="2"></circle>
           </svg>
           <span>פריסה ארצית</span>
         </div>
@@ -1189,7 +1189,7 @@
       <p class="contact-cta-section__text">צוות המומחים שלנו זמין לייעץ, לתכנן ולהוציא לפועל כל פרויקט ניסור או קידוח בטון — בדיוק ובמקצועיות ללא פשרות. השאירו פרטים ונחזור אליכם עם פתרון מותאם אישית.</p>
       <a href="#contact-form" class="contact-cta-section__btn">
         <span>צרו קשר עכשיו</span>
-        <svg class="contact-cta-section__btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-element-type="icon" data-icon-type="svg"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <svg class="contact-cta-section__btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-element-type="icon" data-icon-type="svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
       </a>
     </div>
   </div>
@@ -1223,25 +1223,23 @@
         <ul class="footer-contact">
           <li>
             <span class="contact-icon"><i class="fas fa-envelope"></i></span>
-            <span class="contact-text"><a href="mailto:[business_email]">[business_email]</a></span>
+            <span class="contact-text"><a href="mailto:gazafihassan96@gmail.com">gazafihassan96@gmail.com</a></span>
           </li>
           <li>
             <span class="contact-icon"><i class="fas fa-phone"></i></span>
-            <span class="contact-text"><a href="tel:[business_phone]">[business_phone]</a></span>
+            <span class="contact-text"><a href="tel:+972543927886">+972543927886</a></span>
           </li>
-          <li><a href="/"><span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
-            <span class="contact-text">[business_address]</span></a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=%D7%99%D7%95%D7%A8%D7%9D%2020%2C%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%20%D7%99%D7%A4%D7%95%2C%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%2C%206712261%2C%20Israel" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:flex-start;gap:inherit"><span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+            <span class="contact-text">יורם 20, תל אביב יפו, ישראל , 6712261, Israel</span></a></li>
         </ul>
       </div>
 
       <!-- Business Hours -->
       <div class="footer-col footer-hours-col">
         <h4>שעות פעילות</h4>
-        <ul class="footer-hours">
-          <li><a href="/"><span class="hours-day">ימים א'–ה'</span> <span class="hours-time">09:00–18:00</span></a></li>
-          <li><a href="/"><span class="hours-day">יום ו'</span> <span class="hours-time">09:00–13:00</span></a></li>
-          <li><a href="/"><span class="hours-day">שבת</span> <span class="hours-time">סגור</span></a></li>
-        </ul>
+        <ul class="footer-hours"><li><a href="/"><span class="hours-day">יום א’</span> <span class="hours-time">סגור</span></a></li>
+<li><a href="/"><span class="hours-day">ימים ב’–ו’</span> <span class="hours-time">09:00–17:00</span></a></li>
+<li><a href="/"><span class="hours-day">שבת</span> <span class="hours-time">סגור</span></a></li></ul>
       </div>
 
       <!-- Social Media -->
@@ -1272,7 +1270,7 @@
   </div>
 </footer>
   
-  <a href="https://wa.me/[whatsapp_handle]" class="whatsapp-float" aria-label="WhatsApp">
+  <a href="https://wa.me/+972543927886" class="whatsapp-float" aria-label="WhatsApp">
     <i class="fab fa-whatsapp"></i>
   </a>
   
